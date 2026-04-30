@@ -1,0 +1,53 @@
+# Datasets are downloaded on first run, never committed
+data/tdrive/
+data/geolife/
+data/porto/
+data/cache/
+
+# Outputs
+results/tables/
+results/figures/
+results/logs/
+*.log
+*.pkl
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+*.so
+
+# Virtualenvs
+.venv/
+venv/
+env/
+.python-version
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Keep .gitkeep files so empty dirs survive
+!.gitkeep

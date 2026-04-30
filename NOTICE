@@ -1,0 +1,20 @@
+VIN2VICTIM
+Copyright 2026 The VIN2VICTIM Authors
+
+This product includes software developed at the VIN2VICTIM project,
+released under the Apache License, Version 2.0.
+
+Third-party datasets used for evaluation (downloaded by scripts in this
+repository, not redistributed):
+
+- T-Drive (Microsoft Research): https://www.microsoft.com/en-us/research/publication/t-drive-trajectory-data-sample/
+  Yuan et al. T-Drive: Driving Directions Based on Taxi Trajectories. ACM SIGSPATIAL 2010.
+
+- GeoLife (Microsoft Research): https://www.microsoft.com/en-us/download/details.aspx?id=52367
+  Zheng et al. Mining Interesting Locations and Travel Sequences from GPS Trajectories. WWW 2009.
+
+- Porto Taxi Service Trajectory (UCI Machine Learning Repository, DOI 10.24432/C55W25):
+  Moreira-Matias et al. Predicting Taxi-Passenger Demand Using Streaming Data. IEEE TITS 2013.
+
+These datasets are subject to their original licenses. Users of this artifact
+must comply with each dataset's terms of use.

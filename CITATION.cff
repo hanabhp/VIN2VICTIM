@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use VIN2VICTIM in academic work, please cite the conference paper."
+title: "VIN2VICTIM: From Vehicle Identification to Targeted Tracking via Data Broker Exploitation"
+abstract: >-
+  A reproducible four-stage attack pipeline that converts a Vehicle
+  Identification Number into targeted physical surveillance using
+  broker-mediated GPS data. Evaluated on three public datasets.
+authors:
+  - family-names: "Pasandi"
+    given-names: "Hannaneh B."
+    affiliation: "University of California, Berkeley"
+    email: "h.pasandi@berkeley.edu"
+  - family-names: "Sepahi"
+    given-names: "Mohammad"
+    affiliation: "Rivian, Inc. and Old Dominion University"
+    email: "msepa001@odu.edu"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/hanabhp/VIN2VICTIM"
+url: "https://github.com/hanabhp/VIN2VICTIM"
+keywords:
+  - vehicle privacy
+  - location privacy
+  - data brokers
+  - trajectory unicity
+  - VIN
+  - vehicular security
+preferred-citation:
+  type: conference-paper
+  title: "Short: VIN2VICTIM: From Vehicle Identification to Targeted Tracking via Data Broker Exploitation"
+  authors:
+    - family-names: "Pasandi"
+      given-names: "Hannaneh B."
+      affiliation: "University of California, Berkeley"
+    - family-names: "Sepahi"
+      given-names: "Mohammad"
+      affiliation: "Rivian, Inc. and Old Dominion University"
+  collection-title: "Proceedings of the 4th USENIX Symposium on Vehicle Security and Privacy (VehicleSec)"
+  year: 2026
+  publisher:
+    name: "USENIX Association"
+  conference:
+    name: "VehicleSec 2026"
+    city: "Baltimore"
+    region: "MD"
+    country: "US"
+    date-start: 2026-08-10
+    date-end: 2026-08-11
